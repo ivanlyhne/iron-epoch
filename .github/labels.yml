@@ -1,0 +1,66 @@
+# Iron Epoch GitHub Labels
+# Apply with: gh label create --label "name" --color "hex" --description "desc"
+
+- name: "phase: intake"
+  color: "C5DEF5"
+  description: "Intake phase work"
+
+- name: "phase: discovery"
+  color: "BFD4F2"
+  description: "Discovery phase work"
+
+- name: "phase: design"
+  color: "D4C5F9"
+  description: "Design phase work"
+
+- name: "phase: requirements"
+  color: "E4D8FB"
+  description: "Requirements phase work"
+
+- name: "phase: planning"
+  color: "FEF2C0"
+  description: "Planning phase work"
+
+- name: "phase: build"
+  color: "C2E0C6"
+  description: "Build phase work"
+
+- name: "phase: test"
+  color: "F9D0C4"
+  description: "Test phase work"
+
+- name: "phase: deploy"
+  color: "FBCA04"
+  description: "Deploy phase work"
+
+- name: "phase: operate"
+  color: "0075CA"
+  description: "Operate phase — live system"
+
+- name: "phase-gate"
+  color: "0E8A16"
+  description: "Approval gate record"
+
+- name: "bug"
+  color: "D73A4A"
+  description: "Something is broken"
+
+- name: "feature"
+  color: "A2EEEF"
+  description: "New feature request"
+
+- name: "needs-intake"
+  color: "EEEEEE"
+  description: "Feature not yet through Intake"
+
+- name: "needs-triage"
+  color: "E4E669"
+  description: "Needs investigation before action"
+
+- name: "security"
+  color: "B60205"
+  description: "Security finding — prioritize"
+
+- name: "blocked"
+  color: "D93F0B"
+  description: "Cannot proceed — waiting on external factor"
